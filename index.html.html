@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="An exploration of the growing popularity of NCAA women's volleyball, from record crowds to social media influence.">
+<title>The Rise of NCAA Women's Volleyball | Isla Roney</title>
+<style>
+:root{
+  --navy:#26336f; --blue:#5b5bd6; --sky:#e9fbff; --gold:#ffd45c;
+  --ink:#29304a; --muted:#68718a; --paper:#fffaff; --white:#fff;
+  --coral:#ff7b78; --mint:#9be8d2; --lavender:#eee7ff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+header{background:linear-gradient(125deg,#514bc5 0%,#716be8 48%,#ff8d9a 100%);color:white;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:430px;height:430px;border:2px solid rgba(255,255,255,.22);border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 38px rgba(255,255,255,.08),0 0 0 78px rgba(255,255,255,.05)}
+nav{max-width:1100px;margin:auto;padding:20px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;position:relative;z-index:1}
+.brand{font-weight:800;letter-spacing:.08em;font-size:.85rem;text-transform:uppercase}
+nav a{color:#e9efff;text-decoration:none;margin-left:22px;font-size:.9rem}
+nav a:hover{color:var(--gold)}
+.photo{margin:30px 0 10px;border-radius:22px;overflow:hidden;position:relative;background:#eee7ff;box-shadow:0 14px 34px rgba(48,48,110,.13)}
+.photo img{display:block;width:100%;height:360px;object-fit:cover}
+.photo figcaption{padding:11px 16px;background:#fff;color:var(--muted);font-size:.82rem}
+.photo-row{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin:28px 0}
+.photo-row .photo{margin:0}
+.photo-row .photo img{height:260px}
+.photo-tall img{height:310px!important}
+
+.hero{max-width:1100px;margin:auto;padding:88px 26px 100px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:.99;max-width:850px;margin:18px 0 24px;letter-spacing:-.055em}
+.hero p{max-width:670px;color:#d7e1f5;font-size:1.15rem;margin:0}
+.byline{margin-top:34px;color:#b9c8e2;font-size:.9rem}
+main{max-width:1100px;margin:auto;padding:0 26px 70px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-42px;position:relative}
+.stat{background:linear-gradient(145deg,#fff 0%,#fff7f2 100%);border:1px solid #f0e5f2;border-radius:16px;padding:25px;box-shadow:0 12px 30px rgba(16,31,59,.08)}
+.stat strong{display:block;color:var(--blue);font-size:2.35rem;line-height:1.1;letter-spacing:-.04em}
+.stat span{display:block;color:var(--muted);font-size:.9rem;margin-top:9px}
+section{padding:76px 0 8px;scroll-margin-top:25px}
+.section-kicker{color:var(--blue);font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;letter-spacing:-.04em;color:var(--navy);margin:10px 0 22px}
+.lead{font-size:1.15rem;color:#43516a;max-width:820px}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;margin-top:30px}
+.copy p{margin:0 0 18px}
+.callout{background:linear-gradient(135deg,#e9fbff,#f2edff);border-left:5px solid var(--coral);padding:27px;border-radius:0 14px 14px 0}
+.callout blockquote{font-size:1.22rem;line-height:1.45;font-weight:700;color:var(--navy);margin:0}
+.callout small{display:block;color:var(--muted);margin-top:14px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.feature{background:white;border:1px solid #e3e9f3;border-radius:16px;padding:26px}
+.feature .number{font-size:.78rem;color:var(--blue);font-weight:800;letter-spacing:.14em}
+.feature h3{color:var(--navy);font-size:1.3rem;margin:8px 0}
+.feature p{color:#536078;margin:0}
+.banner{margin-top:62px;padding:48px;border-radius:22px;background:linear-gradient(120deg,#514bc5,#5b9ee8 62%,#ff8d9a);color:white}
+.banner h2{color:white;margin-top:0}
+.banner p{max-width:750px;color:#dce7fb;font-size:1.08rem;margin-bottom:0}
+.conclusion{max-width:850px}
+.sources{background:#f0f4fa;border-radius:18px;padding:30px;margin-top:48px}
+.sources h2{font-size:1.7rem;margin-top:0}
+.sources ol{padding-left:22px;margin-bottom:0}
+.sources li{margin:12px 0;color:#48566d;overflow-wrap:anywhere}
+.sources a{color:#2456a6}
+footer{background:#26336f;color:#c4d0e4;text-align:center;padding:28px 20px;font-size:.85rem}
+@media(max-width:720px){
+ .photo img{height:230px}
+ .photo-row{grid-template-columns:1fr}
+ .photo-row .photo img{height:230px}
+ nav{align-items:flex-start;flex-direction:column}
+ nav a{margin:0 16px 0 0}
+ .hero{padding:65px 22px 82px}
+ main{padding-left:20px;padding-right:20px}
+ .stats{grid-template-columns:1fr;margin-top:-30px}
+ .stat{padding:20px}
+ .split,.feature-grid{grid-template-columns:1fr}
+ section{padding-top:58px}
+ .banner{padding:30px 24px}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <nav>
+    <div class="brand">College Sports • Women's Volleyball</div>
+    <div>
+      <a href="#growth">The Growth</a>
+      <a href="#access">Accessibility</a>
+      <a href="#social">Social Media</a>
+      <a href="#impact">Impact</a>
+    </div>
+  </nav>
+  <div class="hero">
+    <div class="eyebrow">A new era in college athletics</div>
+    <h1>The Growing Popularity of NCAA Women's Volleyball</h1>
+    <p>How bigger audiences, easier access, and players' social media presence are bringing women's college volleyball into the spotlight.</p>
+    <div class="byline">By Isla Roney&nbsp; • &nbsp;December 4, 2026</div>
+  </div>
+</header>
+
+<main>
+  <figure class="photo" style="margin-top:28px">
+    <img src="https://www.ncaa.com/_flysystem/public-s3/styles/large_16x9/public-s3/images/2022-10/Eggleston.jpeg?h=d1cb525d&itok=wpmcHMY1" alt="College volleyball players competing at the net during a match">
+    <figcaption>College volleyball in action — the athleticism and teamwork helping bring new fans to the sport</figcaption>
+  </figure>
+  <div class="stats" aria-label="Key statistics from the essay">
+    <div class="stat"><strong>44.7%</strong><span>Increase in NCAA volleyball attendance over 16 years</span></div>
+    <div class="stat"><strong>1.4M</strong><span>Viewers of the 2025 national championship game</span></div>
+    <div class="stat"><strong>92,003</strong><span>Fans at Nebraska's volleyball event in Memorial Stadium</span></div>
+  </div>
+
+  <section id="growth">
+    <div class="section-kicker">01 / The bigger picture</div>
+    <h2>A sport reaching a wider audience</h2>
+    <p class="lead">Women's college volleyball has grown in attendance, viewership, and fan engagement. Its rise reflects more than exciting competition: it shows how fans discover, follow, and connect with women's sports.</p>
+    <div class="split">
+      <div class="copy">
+        <p>Over the past several years, NCAA women's volleyball has attracted fans who may not have followed the sport before. Social media, expanded coverage, and the visibility of standout programs have helped make college volleyball part of a much larger sports conversation.</p>
+        <p>Programs such as Nebraska have helped demonstrate the scale of interest the sport can generate. Large crowds and nationally watched matches show that women's volleyball can create major sporting moments and build devoted fan communities.</p>
+      </div>
+      <aside class="callout">
+        <blockquote>“A volleyball powerhouse that has established their dominance in the sport as well as their loyal fanbase.”</blockquote>
+        <small>— Reporter quoted in Wu (2024)</small>
+      </aside>
+    </div>
+  </section>
+
+  <div class="photo-row">
+    <figure class="photo photo-tall">
+      <img src="https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Futahutes.com%2Fimages%2F2025%2F11%2F26%2FVB.vsBYU.Warmups_5.jpeg" alt="A college volleyball player diving to save the ball">
+      <figcaption>Fast-paced defensive plays are part of what makes the game exciting</figcaption>
+    </figure>
+    <figure class="photo">
+      <img src="https://news.wisc.edu/content/uploads/2023/11/Vball-Nebraska-2023-11-24BR-2561-Enhanced-NR-1024x682.jpg" alt="Wisconsin and Nebraska players competing at the volleyball net">
+      <figcaption>Rivalries and big matchups help build loyal fan communities</figcaption>
+    </figure>
+  </div>
+
+  <section id="access">
+    <div class="section-kicker">02 / Following the game</div>
+    <h2>Accessibility brings fans closer</h2>
+    <p class="lead">When it is easier to watch a match, check a score, or follow a team's season, it becomes easier for new fans to become regular viewers.</p>
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="number">STREAMING</div>
+        <h3>More ways to watch</h3>
+        <p>Streaming platforms and online coverage allow fans to follow matches beyond the arena, making college volleyball easier to discover.</p>
+      </article>
+      <article class="feature">
+        <div class="number">LIVE UPDATES</div>
+        <h3>Keeping up in real time</h3>
+        <p>Schedules, scores, and game updates help fans stay connected to teams throughout the season—even when they cannot watch every match.</p>
+      </article>
+    </div>
+    <div class="banner">
+      <h2>92,003 fans. One volleyball event.</h2>
+      <p>Nebraska's Memorial Stadium match offered a striking example of the audience women's volleyball can attract. The event showed that college volleyball can bring a crowd on a scale usually associated with the country's most-followed sports.</p>
+    </div>
+  </section>
+
+  <figure class="photo">
+    <img src="https://storage.ghost.io/c/53/f5/53f5bc73-fa4e-483f-9306-7508c83932e5/content/images/2023/12/Caroline_Bien-1.jpg" alt="A college volleyball player diving across the court as fans watch">
+    <figcaption>Fans bring energy to college volleyball, helping create an atmosphere that keeps people coming back</figcaption>
+  </figure>
+
+  <section id="social">
+    <div class="section-kicker">03 / Beyond the court</div>
+    <h2>Social media creates personal connections</h2>
+    <p class="lead">TikTok and Instagram help turn teams and athletes into familiar faces, not just names on a roster.</p>
+    <div class="split">
+      <div class="copy">
+        <p>Players and teams use social platforms to share highlights, match information, behind-the-scenes moments, and glimpses of life away from the court. This gives fans more ways to connect with athletes and follow their journeys through a season.</p>
+        <p>Players such as Harper Murray and Lexi Rodriguez have helped bring attention to Nebraska volleyball. Their visibility illustrates how an athlete's online presence can introduce the sport to new audiences. A large following can also create opportunities for partnerships and brand deals.</p>
+        <p>As the Inspiring Circle Editorial notes, social platforms can increase volleyball's visibility by showcasing exciting rallies and impressive plays.</p>
+      </div>
+      <aside class="callout">
+        <blockquote>Social media lets fans connect with the personalities and stories behind the athletes.</blockquote>
+        <small>One reason online content can help grow a team's fanbase</small>
+      </aside>
+    </div>
+  </section>
+
+  <section id="impact">
+    <div class="section-kicker">04 / A wider cultural impact</div>
+    <h2>Changing how people see women's sports</h2>
+    <p class="lead">The growth of NCAA volleyball matters beyond attendance numbers. More visibility gives women athletes a larger platform and helps challenge assumptions about which sports deserve attention.</p>
+    <div class="copy conclusion">
+      <p>When young fans see talented women competing in front of packed crowds and building large audiences, they see examples of women succeeding at the highest levels of college sports. These athletes can become role models and help inspire the next generation of players.</p>
+      <p>Women's sports still receive less attention than many men's sports, but the rise of college volleyball offers a hopeful example of what can happen when athletes, teams, media, and fans build momentum together.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="banner">
+      <h2>The next chapter is still being written.</h2>
+      <p>The growing popularity of NCAA women's volleyball shows the power of access, social media, and athlete visibility. As more people tune in and connect with players, the sport has an opportunity to keep expanding its audience and influence.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div>Isla Roney · December 4, 2026</div>
+  <div style="margin-top:6px"><a href="#top" style="color:#f2bd4b;text-decoration:none">Back to top ↑</a></div>
+</footer>
+</body>
+</html>
